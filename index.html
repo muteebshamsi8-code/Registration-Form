@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Student Registration Form</title>
+</head>
+<body>
+  <fieldset>
+  <legend ><h1>
+    Student Registration Form:
+  </h1></legend>
+  <form >
+  <label for="Rollno">Roll No:
+  <input type="number" name="Rollno" id="Rollno" required placeholder="Enter Your Roll no" min="0">
+  </label>
+  <br><br>
+  <label for="SName">Student Name:
+    <input type="text" name="SName1" id="SName" placeholder="First-Name" required> -
+    <input type="text" name="SName2" id="SName" placeholder="Last-Name" required>
+  </label>
+  <br><br>
+  <label for="Father-Name">Father Name:
+    <input type="text" name="Father-Name" id="Father-Name" placeholder="Enter Your Father Name" required>
+  </label>
+  <br><br>
+  <label for="DOB">Date Of Birth:
+    <input type="date" name="DOB" id="DOB">
+  </label>
+  <br><br>
+  <label for="Pno"> Phone no:
+    <input type="tel" name="Phone no" id="Phone no" placeholder="Enter Your Phone no" required>
+  </label>
+  <br><br>
+  <label for="email"> Enter Your Email:
+    <input type="email" name="email" id="email" placeholder="Enter Your Email" required>
+  </label>
+  <br><br>
+  <label for="UserPass">Password:
+    <input type="password" name="UserPass" id="UserPass" placeholder="Enter Your Password" required>
+  </label>
+  <br><br>
+   <label>Select Your Gender:</label><br>
+    <label for="Male">Male
+      <input type="radio" name="Gender" id="Male" >
+    </label>
+      <label for="Female">Female
+      <input type="radio" name="Gender" id="Female">
+    </label>
+      <label for="Other">Other
+      <input type="radio" name="Gender" id="Other">
+      <br><br>
+      <label>Department:
+      </label><br>
+      <input type="checkbox" name="CSE" id="CSE">
+      <label for="CSE">CSE</label>
+      <input type="checkbox" name="Mech" id="Mech">
+      <label for="Mech">Mech</label>
+      <input type="checkbox" name="IT" id="IT">
+      <label for="IT">IT</label>
+      <input type="checkbox" name="Civil" id="Civil">
+      <label for="Civil">Civil</label>
+      <input type="checkbox" name="ECE" id="ECE">
+      <label for="ECE">ECE</label>
+      <br><br>
+      <label for="Course">Courses:</label>
+      <select> 
+        <option >--------Select Your Course--------</option>
+        <option value="">HTML</option>
+        <option value="">CSS</option>
+        <option value="">JavaScript</option>
+        <option value="">ReactJS</option>
+      </select><br><br>
+      <label>Student Photo:
+        <input type="file" name="Student Photo" required>
+      </label>
+      <br><br>
+      <label for="City">City:</label>
+      <select>
+        <option>Select Your City</option>
+        <option>Karachi</option>
+        <option>Lahore</option>
+        <option>Bhawalpur</option>
+        <option>Gujranwala</option>
+      </select>
+      <br><br>
+      <label for="Address">Address:</label><br>
+      <textarea name="Address" id="Address" cols="40" rows="4" placeholder="Enter Your Address"></textarea>
+      <br><br> 
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      </fieldset>
+      </form>
+
+</body>
+</html>
